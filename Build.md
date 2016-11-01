@@ -6,8 +6,7 @@
 
 ## 1. Download codes
 - Clone codes in a following repository.
-- [Haste framework](https://github.com/nhnent/haste.framework)
-(https://github.com/nhnent/haste.framework.git)
+- [TOAST Haste framework](https://github.com/nhnent/toast-haste.framework)
 
 ## 2. Install IDE
 - Download and install IntelliJ Community Edition in a following site.
