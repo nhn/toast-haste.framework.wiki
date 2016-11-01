@@ -1,5 +1,5 @@
 ***
-[Home](https://github.com/nhnent/haste.framework/wiki)
+[Home](https://github.com/nhnent/toast-haste.framework/wiki)
 ***
 (Korean)
 ***
