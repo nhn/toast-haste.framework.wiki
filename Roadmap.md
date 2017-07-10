@@ -11,9 +11,9 @@
 
 |Milestone|Release Date|
 |---------|------------|
-|1.1.0    | Q2 2017 |
-|1.2.0    | Q3 2017 |
-|1.3.0    | Q4 2017 |
+|1.1.0    | Q3 2017 |
+|1.2.0    | Q4 2017 |
+|1.3.0    | Q1 2018 |
 
 ### Planned 1.1.0 features
 - Support UDP client for the performance test.
